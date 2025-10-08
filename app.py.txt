@@ -1,0 +1,19 @@
+from flask import Flask, render_template_string
+
+app = Flask(__name__)
+
+@app.route('/')
+def home():
+    html = """
+    <html>
+    <head><title>Smart Clip App</title></head>
+    <body style="font-family:Arial;text-align:center;margin-top:50px;">
+        <h1>🎬 Gemini Smart Clip Maker</h1>
+        <p>Halo Bang Iwan! Aplikasi kamu sudah online di Render 🚀</p>
+    </body>
+    </html>
+    """
+    return render_template_string(html)
+
+if __name__ == "__main__":
+    app.run(host='0.0.0.0', port=5000)
